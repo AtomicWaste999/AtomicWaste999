@@ -1,16 +1,40 @@
-## Hi there 👋
+Hi! 👋 I'm Emir Astrovskiy
 
-<!--
-**AtomicWaste999/AtomicWaste999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💡 Python developer currently learning and building Telegram bots and other backend tools.
 
-Here are some ideas to get you started:
+🔧 Hard Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python, OOP, algorithms
+
+Telegram Bot Development (pyrogram)
+
+PyGame
+
+Flask, REST API
+
+SQLite
+
+📌 My Projects
+
+Flask Weather API
+ – simple API for weather data
+
+Telegram Bot with Mini-Games
+
+Image Prediction Model – a small ML model that can recognize what is on an image
+
+Parkour Game (PyGame) – a simple platformer/parkour-style game
+
+Pycharm Helper → Telegram Port – a helper tool that shows exact time, solves math tasks, and includes small games
+
+🎯 About Me
+
+I'm 15, learning Python, and I enjoy building complex and interesting things.
+
+I get along with PCs and laptops very well, and I like understanding how things work under the hood.
+
+Still actively learning Python and improving my skills every day.
+
+📫 Contact
+
+Telegram: @GGF_xyz
