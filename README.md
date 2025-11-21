@@ -1,6 +1,6 @@
 Hi! 👋 I'm Emir Astrovskiy
 
-💡 Python developer currently learning and building Telegram bots and other backend tools.
+💡 Python developer currently learning and building Telegram bots and backend tools.
 
 🔧 Hard Skills
 
@@ -14,6 +14,18 @@ Flask, REST API
 
 SQLite
 
+🤝 Soft Skills
+
+Strong math skills — can solve problems quickly and accurately
+
+Fast reading & comprehension
+
+Multilingual: Ukrainian, Russian, English, and German
+
+Curious and persistent — enjoy understanding complex concepts
+
+Tech-savvy — good with PCs, laptops, and software
+
 📌 My Projects
 
 Flask Weather API
@@ -21,17 +33,15 @@ Flask Weather API
 
 Telegram Bot with Mini-Games
 
-Image Prediction Model – a small ML model that can recognize what is on an image
+Image Prediction Model – ML model that recognizes what’s in an image
 
-Parkour Game (PyGame) – a simple platformer/parkour-style game
+Parkour Game (PyGame) – a platformer-style parkour game
 
-Pycharm Helper → Telegram Port – a helper tool that shows exact time, solves math tasks, and includes small games
+Pycharm Helper → Telegram Port – shows time, solves math tasks, and includes mini-games
 
 🎯 About Me
 
 I'm 15, learning Python, and I enjoy building complex and interesting things.
-
-I get along with PCs and laptops very well, and I like understanding how things work under the hood.
 
 Still actively learning Python and improving my skills every day.
 
